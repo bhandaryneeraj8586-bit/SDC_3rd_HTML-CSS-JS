@@ -1,0 +1,30 @@
+/* Universal Selector */
+* {
+    margin: 10px;
+    font-family: Arial, sans-serif;
+}
+
+/* Element Selector */
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+/* ID Selector */
+#heading {
+    color: red;
+    text-align: center;
+}
+
+/* Class Selector */
+.highlight {
+    background-color: yellow;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+/* Grouping Selector */
+h1, div {
+    color: green;
+    text-align: center;
+}
