@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Combinator Selectors</title>
+    <link rel="stylesheet" href="combinatorselector.css">
+</head>
+<body>
+
+    <h1>CSS Combinator Selectors Demo</h1>
+
+    <!-- Descendant Selector -->
+    <section>
+        <h2>1. Descendant Selector</h2>
+        <div>
+            <p>This paragraph is inside the div (Descendant).</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Child Selector -->
+    <section>
+        <h2>2. Child Selector</h2>
+        <div class="parent">
+            <p>Direct child paragraph.</p>
+
+            <div>
+                <p>Nested paragraph (not a direct child).</p>
+            </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- Adjacent Sibling Selector -->
+    <section>
+        <h2>3. Adjacent Sibling Selector</h2>
+
+        <h3>Heading</h3>
+        <p>This paragraph comes immediately after h3.</p>
+        <p>This paragraph is not adjacent.</p>
+    </section>
+
+    <hr>
+
+    <!-- General Sibling Selector -->
+    <section>
+        <h2>4. General Sibling Selector</h2>
+
+        <h4>Sub Heading</h4>
+
+        <p>First sibling paragraph.</p>
+        <div>A div between paragraphs.</div>
+        <p>Second sibling paragraph.</p>
+        <p>Third sibling paragraph.</p>
+    </section>
+
+</body>
+</html>

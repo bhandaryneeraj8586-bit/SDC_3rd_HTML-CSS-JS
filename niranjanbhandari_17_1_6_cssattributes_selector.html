@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Attribute Selectors</title>
+    <link rel="stylesheet" href="attributeselector".css">
+</head>
+<body>
+
+    <h1>CSS Attribute Selectors Demo</h1>
+
+    <!-- [attribute] -->
+    <div title="Information">
+        This div has a title attribute.
+    </div>
+
+    <hr>
+
+    <!-- [attribute="value"] -->
+    <input type="text" placeholder="Text Box">
+    <br><br>
+    <input type="password" placeholder="Password Box">
+
+    <hr>
+
+    <!-- [attribute~="value"] -->
+    <p class="highlight important">
+        This paragraph contains the class "highlight".
+    </p>
+
+    <p class="important">
+        This paragraph does not contain the highlight class.
+    </p>
+
+    <hr>
+
+    <!-- [attribute|="value"] -->
+    <p lang="en">English Text</p>
+    <p lang="en-US">American English Text</p>
+    <p lang="fr">French Text</p>
+
+    <hr>
+
+    <!-- [attribute^="value"] -->
+    <a href="https://www.google.com">Google (HTTPS)</a>
+    <br>
+    <a href="http://example.com">Example (HTTP)</a>
+
+    <hr>
+
+    <!-- [attribute$="value"] -->
+    <a href="notes.pdf">Download PDF Notes</a>
+    <br>
+    <a href="photo.jpg">View Image</a>
+
+    <hr>
+
+    <!-- [attribute*="value"] -->
+    <img src="college_logo.png" alt="College Logo">
+    <br><br>
+    <img src="banner.png" alt="Banner">
+
+</body>
+</html>
